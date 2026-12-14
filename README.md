@@ -4,6 +4,12 @@
 
 Drop `.md` or `.txt` files into `inbox/`, or add them through the small FastAPI/HTMX dashboard. A nightly Hermes cron job processes each item, creates a standalone HTML report in a dated outbox folder, records a run note in `runs/`, moves the source file to `inbox/complete/`, and regenerates static outbox indexes.
 
+## Waybar quick capture
+
+With WIS at `~/workspace/wis`, link `waybar/` to `~/.config/waybar/waybar_wis`, include its `module.jsonc`, import its `style.css`, and add `custom/wis` to the bar. Requires system Python with PyGObject, GTK 3, gtk-layer-shell and a Wayland compositor supporting layer shell. Reserve Waybar signal 13 for refresh.
+
+Hover the moon for queue previews. Click to type a request, then Enter to save or Esc to cancel. Capture writes directly to the inbox without Docker. Right-click opens the dashboard at http://localhost:8765/.
+
 ## Directory layout
 
 ```text

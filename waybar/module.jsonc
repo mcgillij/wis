@@ -1,0 +1,12 @@
+{
+    "custom/wis": {
+        "exec": "/usr/bin/python $HOME/workspace/wis/scripts/waybar_wis.py",
+        "return-type": "json",
+        "interval": 10,
+        "signal": 13,
+        "tooltip": true,
+        "exec-on-event": false,
+        "on-click": "/usr/bin/python $HOME/workspace/wis/scripts/waybar_wis.py add",
+        "on-click-right": "xdg-open http://localhost:8765/"
+    }
+}
